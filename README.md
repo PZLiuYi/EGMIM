@@ -14,6 +14,7 @@ pip install numpy opencv-python tqdm mmsegmentation einops pillow scipy albument
 
 ### 2. Dataset Preparation
 Organize supported datasets (ISPRS Potsdam/Vaihingen, GID, LandCover.Ai) as follows:
+
 EGMIM/
 └── data/
     ├── ISPRS/
