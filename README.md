@@ -1,4 +1,3 @@
-```markdown
 # EGMIM: Edge-Guided Mask Image Modeling with Domain-Adaptive Pretraining for Remote Sensing Image Semantic Segmentation
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)
 ![PyTorch 1.12+](https://img.shields.io/badge/pytorch-1.12%2B-orange)
