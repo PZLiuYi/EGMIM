@@ -54,9 +54,9 @@ If this work contributes to your research, please cite:
 @article{liu2025egmim,
   title={Edge-Guided Mask Image Modeling with Domain-Adaptive Pretraining for Remote Sensing Image Semantic Segmentation},
   author={Liu, Peizhuo and Zhu, Hongbo and Mi, Xiaofei and Yang, Jian and Meng, Yuke and Zhao, Huijie and Gu, Xingfa},
-  journal={Remote Sensing},
+  journal={Sensors},
   volume={17},
-  year={2025},
+  year={2026},
   publisher={MDPI}
 }
 ```
