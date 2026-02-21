@@ -10,7 +10,8 @@ Official implementation of "A Systematic Study on Pretraining Strategies for Low
 
 ## Conceptual Diagram
 
-![Conceptual diagram of this study](https://via.placeholder.com/705x283?text=Conceptual+Diagram)
+<img width="1544" height="616" alt="image" src="https://github.com/user-attachments/assets/d00ef667-b326-4165-ac8f-e85a9b445ef4" />
+
 
 Figure 2. Conceptual diagram of this study. We systematically benchmark various pretraining strategies (left) and demonstrate that the proposed GPPT+DAPT framework with EGMIM (middle) yields superior segmentation performance under limited labeled data, as validated by experimental benchmarks and analysis (right).
 
