@@ -23,6 +23,23 @@ Official implementation of "A Systematic Study on Pretraining Strategies for Low
 |-------------|-------|------|------|------|
 | mF1 Score   | 84.85 | 88.33 | 88.96 | 90.31 |
 
+## ToDo List (Code Release)
+### Core Implementation
+- [ ] Release complete codebase for **Two-phase Pretraining Framework** (GPPT + DAPT)
+- [ ] Publish EGMIM (Edge-Guided Mask Image Modeling) core module code
+- [ ] Provide dataset preparation scripts for HRGC, ISPRS Potsdam/Vaihingen, GID, LandCover.Ai
+- [ ] Upload pretrained model weights (GPPT on HRGC, DAPT on each target dataset)
+
+### Training & Evaluation
+- [ ] Release training scripts for low-label semantic segmentation (support 1/100, 1/32, 1/16, full label ratios)
+- [ ] Provide evaluation code for mIoU/mF1 calculation (consistent with paper results)
+- [ ] Add inference demo code for single remote sensing image segmentation
+
+### Environment & Documentation
+- [ ] Upload detailed environment configuration file (requirements.txt / environment.yml)
+- [ ] Write step-by-step run instructions (pretraining → finetuning → evaluation)
+- [ ] Add code comments and docstrings for key modules (EGMIM, domain adaptation)
+
 ## Citation
 ```bibtex
 @article{liu2025egmim,
