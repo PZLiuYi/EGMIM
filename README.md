@@ -1,7 +1,4 @@
 # A Systematic Study on Pretraining Strategies for Low-Label Remote Sensing Image Semantic Segmentation
-![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)
-![PyTorch 1.12+](https://img.shields.io/badge/pytorch-1.12%2B-orange)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 Official implementation of "A Systematic Study on Pretraining Strategies for Low-Label Remote Sensing Image Semantic Segmentation" (published in Sensors 2026), a state-of-the-art method for remote sensing image (RSI) semantic segmentation under low-label scenarios.
 
@@ -52,9 +49,6 @@ Official implementation of "A Systematic Study on Pretraining Strategies for Low
   doi={10.3390/s25xxxxxx}
 }
 ```
-
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Acknowledgements
 This code is built on open-source projects including:
