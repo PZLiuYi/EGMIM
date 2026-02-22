@@ -96,4 +96,3 @@ This code is built on open-source projects including:
 - [MMSegmentation](https://github.com/open-mmlab/mmsegmentation)
 - [Swin-Transformer V2](https://github.com/microsoft/Swin-Transformer)
 - [Scikit-Image](https://scikit-image.org/) (for Canny edge detection)
-```
