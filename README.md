@@ -97,7 +97,3 @@ This code is built on open-source projects including:
 - [Swin-Transformer V2](https://github.com/microsoft/Swin-Transformer)
 - [Scikit-Image](https://scikit-image.org/) (for Canny edge detection)
 ```
-
----
-
-如果你需要，我可以帮你把图的占位链接替换成你本地的实际文件路径，让它在GitHub上可以直接显示，要帮你改吗？
